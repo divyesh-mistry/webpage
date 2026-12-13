@@ -1,4 +1,25 @@
-# Content provenance - 6 November 2026
+# Content provenance
+
+## Corrected CV update — 13 December 2026
+
+The latest author-supplied final LaTeX CV and the TMS clarification take precedence over the earlier December PDF and the historical November notes below. On 13 December 2026 the author explicitly requested replacement of the public CV download. The final source was compiled to a four-page A4 PDF, visually reviewed on every page, and checked for embedded hyperlink targets and complete page numbering before replacing `files/Divyesh_CV.pdf`. Chat escaping and local font loading were corrected without changing the supplied content.
+
+| Content | Source and editorial decision |
+| --- | --- |
+| Teaching and mentoring | The corrected CV supplies the CMRIT teaching subjects and dates, IIT Bombay teaching-assistant courses, IIT Kharagpur laboratory teaching, and research mentoring. These are author-provided accounts. The public page presents completed teaching separately from a general statement of teaching approach. |
+| Selected undergraduate supervision | The [CMRIT 2017–18 institutional project record, pages 2–3](https://www.cmrit.ac.in/wp-content/uploads/2022/04/2017-18_Project-Internship-Mini-Projects.pdf#page=2) names Divyesh Mistry as guide for the semi-automated pesticide sprayer and flex-sensor-controlled wheelchair, with four students in each selected project. Student names and identifiers are not reproduced on the webpage. |
+| Education | The corrected author CV supplies **Associate Membership Examination, Aero-Mechanical Stream**, Aeronautical Society of India, 2013, and describes it as a bachelor's-equivalent qualification in Aeronautical Engineering. The website replaces the abbreviated B.E. label with that precise qualification. The M.Tech. thesis title and supervisor are added from the corrected CV. |
+| Current adhesive research | Replica-based studies of stiffness, glass-transition behaviour, and shear response are described as current work, with higher-scale damage and delamination descriptions as the intended application. |
+| Statistical analysis | The corrected CV states that current research uses Gaussian-process regression, Ornstein–Uhlenbeck noise modelling, and likelihood-based estimation. The site describes this use; it does not attribute original development of the GP/OU model to the author. |
+| IIT Bombay contributions | The corrected CV supplies the Abaqus UMAT implementation, consistent tangent Jacobians, SHPB testing, specimen preparation, and doctoral transfer of MD-derived parameters into DDD. These activities are distinguished from the separate crack-free tungsten DDD workflow. |
+| Tungsten manuscript | The corrected CV retains **Under review at Engineering Fracture Mechanics**. Its approximate 870 K work-based crossover is described as an internal indicator for the simulated geometry and high-rate loading conditions, not a direct prediction of experimental DBTT. The manuscript continues to link to the author's Google Scholar profile. |
+| TMS 2025 | The author explicitly requested **accepted conference contribution** on 13 December 2026. The work appears in the [official printed technical programme, page 96](https://www.tms.org/TMS2025/downloads/TMS2025_TechnicalProgram.pdf#page=96). The website records acceptance and does not claim delivery of the scheduled talk. The output count remains four conference contributions. |
+| COMPLAS 2023 | The contribution title now follows the corrected CV and [official programme, page 9](https://congressarchive.cimne.com/complas_2023/assets/complas2023.cimne.com_event_program_pdf_html4.pdf#page=9), including the programme's wording “prior particles boundaries in Ni superalloys”. |
+| Service and affiliations | The corrected CV confirms ASME and SAE International reviewing, TMS affiliation, and Associate Membership of AeSI. The earlier December PDF's Chemical Physics entry is superseded. No review count or service start date is inferred. |
+| Public scope | Institution-specific prospective Imperial teaching/research plans and fellowship proposal preparation are not presented as existing appointments, funded awards, or completed research outcomes. The earlier requests to omit ONR project dates/award reference and generic conference presentation labels remain in force. |
+| Final CV download | The downloadable PDF preserves the author's final supplied text, including the ONR reference and project dates and the TMS wording “Accepted and scheduled oral presentation”. The webpage continues to omit the ONR dates/reference and records TMS as an accepted contribution. The PDF's two published articles and separately labelled preprint/manuscript under review are not conflated. All five webpage CV links use a content-version query to refresh cached downloads. |
+
+## Historical sources and decisions
 
 ## Professional service update — 8 November 2026
 
@@ -32,4 +53,4 @@ This website update uses the CVN generated on 30 October 2026 as source material
 - Current simulated mechanical tests are distinguished from the earlier SHPB experiments. Research aims are distinguished from completed outcomes.
 - Each publication preserves the author's name as shown in that record; these name variants do not alter the consistent professional name used for the website.
 
-The supplied CVN is an author-provided source. Appointment and experimental records have not been independently authenticated against employment letters or laboratory records. TMS presentation-title wording is CVN-sourced; no full abstract record was recovered. The IMPLAST booklet was available through the indexed organiser-hosted record, although direct retrieval timed out. The existing public CV is unchanged and still contains older appointment dates/titles and a preprint under its manuscripts-in-preparation heading; these cross-document discrepancies should be resolved before publication if the downloadable CV is to be fully consistent with the webpage.
+The November notes record the earlier source checks; the December section takes precedence where the details differ. Author-provided appointment, course, qualification, and experimental accounts have not been independently authenticated against original appointment letters, qualification certificates, or laboratory records. The author's final request to replace the public CV supersedes the earlier instruction to use the supplied CVs only as information sources.

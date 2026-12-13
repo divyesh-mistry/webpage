@@ -10,14 +10,14 @@ Production site: `https://divyesh-mistry.github.io/webpage/`
 
 ## Main Pages
 
-- `index.html` - professional profile, experience, featured research, education, conference activity, and contact
+- `index.html` - professional profile, experience, featured research, teaching and supervision, education, conference activity, professional service, and contact
 - `publications.html` - published articles, manuscripts under review, public preprint links, research software, conference contributions, and BibTeX citations
 - `ppbDD.html` - research overview for the ASME prior-particle-boundary DDD study
 - `polyDDD.html` - overview of the public polycrystalline tungsten DDD workflow
 
 ## Professional Documents
 
-- `files/Divyesh_CV.pdf` - existing public curriculum vitae; the CVN supplied for the November 2026 webpage update is a content reference, not a replacement download
+- `files/Divyesh_CV.pdf` - public curriculum vitae, replaced on 13 December 2026 with the author's final four-page CV after compilation, page-by-page visual review, and hyperlink checks
 
 ## Images and Motion
 
