@@ -113,3 +113,22 @@ document.querySelectorAll('details').forEach((details) => {
     if (!details.open) details.querySelectorAll('video').forEach((video) => video.pause());
   });
 });
+
+document.querySelectorAll('[data-copy-citation]').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const citation = document.getElementById(button.dataset.copyCitation);
+    const status = button.closest('.citation-tools')?.querySelector('.copy-status');
+    if (!citation || !status) return;
+    button.disabled = true;
+    try {
+      await navigator.clipboard.writeText(citation.textContent.trim());
+      button.textContent = 'Copied';
+      status.textContent = 'Citation copied.';
+    } catch {
+      button.textContent = 'Copy BibTeX';
+      status.textContent = 'Select the citation text to copy.';
+    } finally {
+      button.disabled = false;
+    }
+  });
+});

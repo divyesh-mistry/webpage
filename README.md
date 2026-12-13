@@ -10,10 +10,11 @@ Production site: `https://divyesh-mistry.github.io/webpage/`
 
 ## Main Pages
 
-- `index.html` - professional profile, experience, featured research, teaching and supervision, education, conference activity, professional service, and contact
+- `index.html` - professional profile, featured contributions, prospective research direction, experience, teaching and supervision, education, service, and contact
 - `publications.html` - published articles, manuscripts under review, public preprint links, research software, conference contributions, and BibTeX citations
 - `ppbDD.html` - research overview for the ASME prior-particle-boundary DDD study
-- `polyDDD.html` - overview of the public polycrystalline tungsten DDD workflow
+- `md-superalloys.html` - nickel-superalloy MD study, source-attributed quantitative evidence, contribution statement, model scope, and simulation
+- `polyDDD.html` - public polycrystalline tungsten DDD workflow, versioned citation, and reuse terms
 
 ## Professional Documents
 
@@ -24,6 +25,8 @@ Production site: `https://divyesh-mistry.github.io/webpage/`
 - `img/research-banner.jpg` - multiscale banner used behind the homepage name
 - `img/web/` - resized, compressed copies of the original photographs and publication certificate
 - Original photographs are retained in their existing folders.
+- `img/research_updates/nickel-md-crss-regimes.png` renders the original CRSS plot from the author's arXiv:2504.16409v3, Figure 6. Axes, data, and fitted curves are retained; the webpage links to the source and full-size image.
+- `video/previews/` contains smaller H.264 playback copies with fast-start metadata. All decoded source frames are retained. The four original videos remain unchanged and are linked from the research pages.
 - Muted simulation previews loop automatically when visible and pause off screen or in a hidden tab. Native controls remain available, manual pause is respected, and reduced-motion preferences disable automatic playback. Videos use `preload="none"` before entering view.
 - The pages use system fonts and local CSS/JavaScript without a framework or external icon/font dependencies.
 
@@ -41,7 +44,9 @@ Then open `http://localhost:8000/`.
 python3 tools/check_site.py
 ```
 
-The audit checks metadata, local links and anchors, assets and video posters, duplicate IDs, main/heading landmarks, accessible label/control references, image alt text and layout dimensions, and safe external-tab attributes. GitHub Actions runs the same check on every push and pull request.
+The audit checks metadata, local links and anchors, assets and video posters, duplicate IDs, main/heading landmarks, accessible label/control references, image alt text and layout dimensions, safe external-tab attributes, simulation controls, citation targets, and sitemap coverage. GitHub Actions runs the same check on every push and pull request.
+
+The software is described as publicly available research code. Its repository currently reserves reuse rights; the website does not imply a permissive open-source licence. The displayed version and BibTeX follow the repository's citation metadata.
 
 For visual review, check all pages at desktop, tablet, and narrow mobile widths. Exercise the mobile menu with pointer and Escape, each output filter, citation disclosures, and the simulation controls. Navigation and output lists remain available without JavaScript.
 

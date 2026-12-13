@@ -1,5 +1,21 @@
 # Content provenance
 
+## Research presentation and usability review — 14 December 2026
+
+The author requested implementation of all six proposed improvements, preservation of working animations, and multiple content and interaction checks.
+
+| Content | Source and editorial decision |
+| --- | --- |
+| Research direction | Adapted from the final CV's manufacturing-defect, bonded-structure, validation, and uncertainty themes. It is explicitly prospective; aims and intended validation do not imply an awarded grant or completed result. |
+| Nickel MD case study | The final CV supplies the personal contribution statement. The [author preprint, arXiv:2504.16409v3](https://arxiv.org/abs/2504.16409v3), sections 2.2–4 and Figure 6, supports two regimes, similar exponents/different prefactors, 300/500/700 K calculations, and a 12–13 nm transition along dislocation motion in the studied cubic configurations. |
+| Quantitative figure | The new PNG renders the original plot in Figure 6 on preprint page 9, excluding page margins and caption. Axes, data, legend and fitted curves are unchanged. The page credits Mistry and Ramabathiran, links to the source page, and supplies a text description and full-size image link. No plot data were invented or digitised. |
+| Personal contributions | Homepage cards distinguish MD simulations/analysis/original draft, PPB framework development/analysis, and tungsten fracture workflows. Detailed MD and software roles follow the final CV. Current adhesive work remains a research-team contribution. |
+| Tungsten DDD diagnostics | The [metrics implementation](https://github.com/divyesh-mistry/ddd-w-poly/blob/e30d5876d1ee8250725c95746de759d5f879dae8/src/ddd_w_poly/metrics.py) describes a segment-count-based density proxy. The page qualifies this diagnostic and derived hardening, including remeshing sensitivity. Independent, crack-free DDD is not presented as quantitatively coupled to MD fracture. |
+| Software citation and licence | [CITATION.cff](https://github.com/divyesh-mistry/ddd-w-poly/blob/main/CITATION.cff) records version 0.1.0, 2026, and the author. The [licence](https://github.com/divyesh-mistry/ddd-w-poly/blob/main/LICENSE) reserves all rights and requires prior written permission. Public pages use publicly available research code, display version/BibTeX, and link to both records. No licence, DOI, release or reuse permission was created on the software repository. |
+| Conference completeness | IMPLAST now links to the [official abstract booklet, page 351, MS:05-03](https://implast2025.iitr.ac.in/wp-content/uploads/2025/10/abstract-booklet-implast2025.pdf#page=351). TMS remains an accepted contribution. Generic oral/presenter labels and the EMI coauthor line remain absent from the conference list. |
+| Motion and assets | Smaller playback copies preserve every decoded source frame. H.264/YUV420P and fast-start metadata support browser playback. The original four videos and existing observer/loop/manual-pause/reduced-motion behaviour are preserved. Study pages link to the originals. |
+| Reading and freshness | Body prose is standardised around 16 px and regular labels around 14 px, with relative font units and larger interaction targets. Secondary footer/scale metadata uses 13 px. Pages display a manual December 2026 update date; the under-review entry states the author-confirmed status month. |
+
 ## Corrected CV update — 13 December 2026
 
 The latest author-supplied final LaTeX CV and the TMS clarification take precedence over the earlier December PDF and the historical November notes below. On 13 December 2026 the author explicitly requested replacement of the public CV download. The final source was compiled to a four-page A4 PDF, visually reviewed on every page, and checked for embedded hyperlink targets and complete page numbering before replacing `files/Divyesh_CV.pdf`. Chat escaping and local font loading were corrected without changing the supplied content.

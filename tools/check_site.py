@@ -1,7 +1,9 @@
 from html.parser import HTMLParser
 from pathlib import Path
+import json
 import re
 from urllib.parse import unquote, urlsplit
+import xml.etree.ElementTree as ET
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -24,6 +26,9 @@ class AuditParser(HTMLParser):
         self.viewport = False
         self.canonical = False
         self.aria_refs = []
+        self.videos = []
+        self.structured_data = []
+        self.in_structured_data = False
 
     def handle_starttag(self, tag, attrs):
         data = dict(attrs)
@@ -43,6 +48,12 @@ class AuditParser(HTMLParser):
             self.canonical = True
         for attribute in ("aria-labelledby", "aria-describedby", "aria-controls"):
             self.aria_refs.extend(data.get(attribute, "").split())
+        if data.get("data-copy-citation"):
+            self.aria_refs.append(data["data-copy-citation"])
+        if tag == "video":
+            self.videos.append(data)
+        if tag == "script" and data.get("type") == "application/ld+json":
+            self.in_structured_data = True
         if tag == "meta" and data.get("name", "").lower() == "description" and data.get("content", "").strip():
             self.description = True
         if tag in {"a", "link"} and data.get("href"):
@@ -55,6 +66,14 @@ class AuditParser(HTMLParser):
             self.blank_links.append(data.get("href", ""))
         if tag == "img":
             self.images.append(data)
+
+    def handle_data(self, data):
+        if self.in_structured_data:
+            self.structured_data.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.in_structured_data = False
 
 
 def local_path(page, value):
@@ -101,6 +120,18 @@ def main():
                 errors.append(f"{page.name}: image missing descriptive alt text: {image.get('src', '')}")
             if not image.get("width") or not image.get("height"):
                 errors.append(f"{page.name}: image missing layout dimensions: {image.get('src', '')}")
+        for video in parser.videos:
+            if "data-autoplay-preview" in video:
+                for attribute in ("controls", "muted", "loop", "playsinline"):
+                    if attribute not in video:
+                        errors.append(f"{page.name}: simulation preview missing {attribute}")
+                if video.get("preload") != "none":
+                    errors.append(f"{page.name}: simulation preview should defer loading until visible")
+        for data in parser.structured_data:
+            try:
+                json.loads(data)
+            except json.JSONDecodeError as error:
+                errors.append(f"{page.name}: invalid structured metadata: {error}")
         for ref in parser.refs:
             path = local_path(page, ref)
             if path is not None and not path.exists():
@@ -122,12 +153,23 @@ def main():
             if path is not None and not path.exists():
                 errors.append(f"{stylesheet.relative_to(ROOT)}: missing local reference: {ref}")
 
+    sitemap = ET.parse(ROOT / "sitemap.xml")
+    urls = {
+        node.text for node in sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")
+    }
+    for page in PAGES:
+        if page.name == "404.html":
+            continue
+        route = "" if page.name == "index.html" else page.name
+        if f"https://divyesh-mistry.github.io/webpage/{route}" not in urls:
+            errors.append(f"{page.name}: missing from sitemap")
+
     if errors:
         print("Site audit failed:")
         for error in errors:
             print(f"- {error}")
         raise SystemExit(1)
-    print(f"Site audit passed for {len(PAGES)} HTML pages: links, anchors, assets, metadata, landmarks, labels, and image dimensions.")
+    print(f"Site audit passed for {len(PAGES)} HTML pages: links, anchors, assets, metadata, landmarks, labels, image dimensions, simulation controls, citation targets, and sitemap.")
 
 
 if __name__ == "__main__":
